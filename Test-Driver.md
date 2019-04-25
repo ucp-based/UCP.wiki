@@ -51,7 +51,6 @@ public class App {
     public static void computeProductivityFactors() {
         productivityFactors = new ProductivityFactors(UCP, 28);
         MH = productivityFactors.calculateMH();
-        System.out.println(MH);
     }
 
     /**
